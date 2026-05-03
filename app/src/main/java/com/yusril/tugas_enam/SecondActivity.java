@@ -32,7 +32,7 @@ public class SecondActivity extends AppCompatActivity {
             finish();
         });
         btnUndira.setOnClickListener(v -> {
-            /// Pergi ke In App browser undira dengan intent, menuju https://undira.ac.id/
+            /// Pergi ke browser menuju web undira https://undira.ac.id/ dengan intent.
             Intent intent = new Intent(Intent.ACTION_VIEW);
             intent.setData(android.net.Uri.parse("https://undira.ac.id/"));
             startActivity(intent);
